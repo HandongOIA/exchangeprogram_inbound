@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Getting to Handong</title>
+<meta name="claude:search" content="Transportation guideline for exchange and visiting students travelling from Incheon or Busan Gimhae airport to Handong Global University in Pohang, Spring 2027. Readers pick the train or the bus, then follow numbered steps for the airport train and KTX or the direct airport bus, and show a Korean address card to a taxi driver. A single scrolling page in navy and pale blue with step timelines, fare tables and a Korean phrase card. Also called an arrival guide, airport transfer guide or getting-here page.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@600;700;800&family=Public+Sans:wght@400;500;600;700&family=Noto+Sans+KR:wght@500;700&display=swap" rel="stylesheet">
+<style>
+/* Layout idea: one narrow column, read top to bottom on a phone at the airport. Decision first, steps second, help last. */
+:root{--navy:#0b2447;--ink:#33445a;--muted:#62728a;--page:#eef3f9;--card:#ffffff;--line:#d5deea;--accent:#2f5fd0;--accent-soft:#e4ecfb;--warn:#8a4b00;--warn-soft:#fff3dc;--stop:#9b1c1c;--stop-soft:#fde8e8;--ok:#14603c;--ok-soft:#e2f4ea;--display:"Libre Franklin","Public Sans",system-ui,sans-serif;--body:"Public Sans",system-ui,-apple-system,"Segoe UI",sans-serif;--ko:"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic",sans-serif}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--navy:#e6eefc;--ink:#c5d0e0;--muted:#93a2b8;--page:#0c1524;--card:#152136;--line:#2a3a55;--accent:#8fb0ff;--accent-soft:#1c2c4d;--warn:#ffcf87;--warn-soft:#3a2a10;--stop:#ffb0b0;--stop-soft:#3d1a1a;--ok:#9be0bb;--ok-soft:#12301f}}
+:root[data-theme="dark"]{color-scheme:dark;--navy:#e6eefc;--ink:#c5d0e0;--muted:#93a2b8;--page:#0c1524;--card:#152136;--line:#2a3a55;--accent:#8fb0ff;--accent-soft:#1c2c4d;--warn:#ffcf87;--warn-soft:#3a2a10;--stop:#ffb0b0;--stop-soft:#3d1a1a;--ok:#9be0bb;--ok-soft:#12301f}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--page);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.6}
+.wrap{max-width:760px;margin:0 auto;padding:0 18px}
+h1,h2,h3{font-family:var(--display);color:var(--navy);text-wrap:balance;margin:0}
+p{margin:0}
+a{color:var(--accent);text-underline-offset:3px}
+a:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px}
+.eyebrow{font-family:var(--display);font-weight:700;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--accent)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px}
+section{padding:28px 0 4px}
+section>h2{font-size:26px;font-weight:800;line-height:1.2;margin:6px 0 10px}
+.lead{max-width:62ch;margin-bottom:16px}
+.stack{display:flex;flex-direction:column;gap:14px}
+.num{font-variant-numeric:tabular-nums}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.top{padding:26px 0 8px}
+.org{font-family:var(--display);font-weight:700;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.top h1{font-size:clamp(38px,9vw,60px);font-weight:800;line-height:1.02;margin:14px 0 12px;letter-spacing:-.01em}
+.top .sub{font-size:18px;max-width:52ch}
+.facts{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:22px}
+.fact{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+.fact b{display:block;font-family:var(--display);font-weight:800;color:var(--navy);font-size:17px;line-height:1.25;margin-top:4px}
+.fact span{font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.jump{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.jump a{font-family:var(--display);font-weight:700;font-size:14px;text-decoration:none;color:var(--navy);background:var(--card);border:1px solid var(--line);border-radius:999px;padding:8px 14px}
+.jump a:hover{border-color:var(--accent)}
+@media (max-width:620px){.facts{grid-template-columns:repeat(2,1fr)}.facts .fact:last-child{grid-column:1/-1}}
+</style>
+<header class="top">
+  <div class="wrap">
+    <div class="org">Handong Global University · Office of International Affairs</div>
+    <h1>Getting to Handong</h1>
+    <p class="sub">Transportation Guideline for Spring 2027 exchange and visiting students. It takes you from your arrival airport to the campus, step by step, and assumes this is your first time in Korea.</p>
+    <div class="facts">
+      <div class="fact"><span>Be on campus by</span><b>Mon, Feb 22<br>10:00 AM</b></div>
+      <div class="fact"><span>Best airport</span><b>Incheon (ICN)</b></div>
+      <div class="fact"><span>Airport to campus</span><b>5 to 6 hours<br>about ₩80,000</b></div>
+    </div>
+    <nav class="jump" aria-label="Sections">
+      <a href="#choose">Choose a route</a>
+      <a href="#train">Train steps</a>
+      <a href="#bus">Bus steps</a>
+      <a href="#busan">From Busan</a>
+      <a href="#taxi">Taxi card</a>
+      <a href="#first">First time in Korea</a>
+      <a href="#help">If something goes wrong</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+
+<style>
+.note{background:var(--accent-soft);color:var(--navy);border:1px solid color-mix(in srgb,var(--accent) 25%,transparent);border-radius:12px;padding:14px 16px;margin-bottom:14px}
+.routes{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.route{display:flex;flex-direction:column;gap:10px}
+.route.rec{border:2px solid var(--accent)}
+.route h3{font-size:20px;font-weight:800;line-height:1.2}
+.tag{align-self:flex-start;font-family:var(--display);font-weight:700;font-size:12px;letter-spacing:.06em;text-transform:uppercase;border-radius:6px;padding:3px 8px;background:var(--accent);color:var(--card)}
+.tag.alt{background:var(--accent-soft);color:var(--navy)}
+.path{display:flex;flex-wrap:wrap;align-items:center;gap:6px;font-family:var(--display);font-weight:700;font-size:13px;color:var(--navy)}
+.path span{background:var(--accent-soft);border-radius:6px;padding:4px 8px}
+.path i{font-style:normal;color:var(--muted)}
+.kv{display:grid;grid-template-columns:auto 1fr;gap:4px 12px;font-size:15px;margin:0}
+.kv dt{color:var(--muted)}
+.kv dd{margin:0;font-weight:600;color:var(--navy)}
+.route ul{margin:0;padding-left:18px;font-size:15px}
+@media (max-width:620px){.routes{grid-template-columns:1fr}}
+</style>
+<section id="choose">
+  <div class="eyebrow">01 · Choose a route</div>
+  <h2>Train or bus from Incheon Airport</h2>
+  <p class="lead">Both routes work from Terminal 1 and Terminal 2. Pick the train unless you have more luggage than you can carry through one station transfer.</p>
+  <p class="note"><b>There is no airport pick-up</b> unless the Office of International Affairs tells you otherwise by email. You travel to campus on your own using this guide.</p>
+  <div class="routes">
+    <div class="card route rec">
+      <span class="tag">Recommended</span>
+      <h3>Route A · Train</h3>
+      <div class="path"><span>Incheon Airport</span><i>→</i><span>Seoul Station</span><i>→</i><span>Pohang Station</span><i>→</i><span>Handong</span></div>
+      <dl class="kv">
+        <dt>Travel time</dt><dd>about 4.5 hours</dd>
+        <dt>Cost</dt><dd>about ₩75,000 to ₩80,000</dd>
+        <dt>Transfers</dt><dd>one, at Seoul Station</dd>
+      </dl>
+      <ul>
+        <li>Fastest, and trains run all day.</li>
+        <li>Pohang Station is the closest arrival point to campus.</li>
+        <li>You carry your luggage through Seoul Station once.</li>
+      </ul>
+    </div>
+    <div class="card route">
+      <span class="tag alt">No transfers</span>
+      <h3>Route B · Direct airport bus</h3>
+      <div class="path"><span>Incheon Airport</span><i>→</i><span>Pohang Bus Terminal</span><i>→</i><span>Handong</span></div>
+      <dl class="kv">
+        <dt>Travel time</dt><dd>about 5.5 to 6 hours</dd>
+        <dt>Cost</dt><dd>about ₩65,000 to ₩75,000</dd>
+        <dt>Transfers</dt><dd>none until Pohang</dd>
+      </dl>
+      <ul>
+        <li>Your bags stay under the bus the whole way.</li>
+        <li>Only about nine buses a day, so you may wait.</li>
+        <li>The bus terminal is farther from campus than the train station.</li>
+      </ul>
+    </div>
+  </div>
+  <p class="lead" style="margin-top:14px">Landing at Busan Gimhae (PUS) instead? Go to <a href="#busan">From Busan Gimhae Airport</a>.</p>
+</section>
+
+<style>
+.steps{list-style:none;margin:0;padding:0;counter-reset:s}
+.steps>li{position:relative;padding:0 0 22px 52px;counter-increment:s}
+.steps>li::before{content:counter(s);position:absolute;left:0;top:0;width:34px;height:34px;border-radius:50%;background:var(--navy);color:var(--page);font-family:var(--display);font-weight:800;display:grid;place-items:center}
+.steps>li::after{content:"";position:absolute;left:16px;top:38px;bottom:4px;width:2px;background:var(--line)}
+.steps>li:last-child{padding-bottom:0}
+.steps>li:last-child::after{display:none}
+.steps h3{font-size:18px;font-weight:800;line-height:1.3;padding-top:4px;margin-bottom:6px}
+.steps p+p{margin-top:8px}
+.meta{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.meta span{font-size:13px;font-weight:600;color:var(--navy);background:var(--accent-soft);border-radius:6px;padding:3px 9px}
+.ko{font-family:var(--ko);font-weight:700;color:var(--navy)}
+p .ko{white-space:nowrap}
+</style>
+<section id="train">
+  <div class="eyebrow">02 · Route A, step by step</div>
+  <h2>Airport train, then KTX</h2>
+  <div class="card">
+    <ol class="steps">
+      <li>
+        <h3>Follow the “Airport Railroad” signs</h3>
+        <p>After customs, the signs lead you down to the Transportation Center on the basement level. This is the same in Terminal 1 and Terminal 2.</p>
+      </li>
+      <li>
+        <h3>Take the AREX Express Train to Seoul Station</h3>
+        <p>Buy the ticket at the orange Express Train counter or machine. The Express Train is non-stop, has reserved seats and has space for suitcases.</p>
+        <p>The All-Stop Train on the same line is cheaper (about ₩5,000) and takes about an hour, but it is a commuter train and can be crowded.</p>
+        <div class="meta"><span>43 min from T1 · 51 min from T2</span><span>about ₩13,000</span><span>every 20 to 40 min</span></div>
+      </li>
+      <li>
+        <h3>At Seoul Station, change to the KTX for Pohang</h3>
+        <p>Follow the “KTX” signs up to the main concourse. Buy a ticket to <b>Pohang</b> <span class="ko">(포항)</span> at the ticket counter, or book earlier in the KORAIL+ app or on the <a href="https://www.korail.com/">Korail website</a>.</p>
+        <p><b>Book in advance if you can.</b> Sunday trains often sell out. Choose a train that leaves at least 3.5 hours after your flight is scheduled to land. If your flight is late, change or refund the ticket in the app or at a ticket counter as early as you can. Do not wait until the train has left.</p>
+        <div class="meta"><span>2 h 20 min to 2 h 35 min</span><span>about ₩50,000</span><span>about 15 trains a day, last one around 10:20 PM</span></div>
+      </li>
+      <li>
+        <h3>Sit in the car printed on your ticket</h3>
+        <p>Check that the platform screen says Pohang <span class="ko">(포항)</span>. Some trains are two trains joined together that split on the way, so the car number matters. Large suitcases go on the racks at the end of each car.</p>
+      </li>
+      <li>
+        <h3>Get off at Pohang Station, the last stop</h3>
+        <p>Walk out of the main exit to the taxi stand and show the driver the <a href="#taxi">taxi card</a> below.</p>
+        <div class="meta"><span>taxi about 15 min</span><span>roughly ₩10,000 to ₩15,000</span></div>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<style>
+.times{display:grid;grid-template-columns:auto 1fr;gap:6px 14px;margin:12px 0 0;font-size:15px}
+.times dt{font-family:var(--display);font-weight:800;color:var(--navy)}
+.times dd{margin:0}
+.small{font-size:13.5px;color:var(--muted)}
+</style>
+<section id="bus">
+  <div class="eyebrow">03 · Route B, step by step</div>
+  <h2>Direct airport bus to Pohang</h2>
+  <div class="card">
+    <ol class="steps">
+      <li>
+        <h3>Buy a bus ticket to Pohang</h3>
+        <p>In Terminal 1 the bus ticket counters are on the 1st floor, the same floor as arrivals. In Terminal 2 they are in the bus terminal on basement level B1. Say “Pohang” or show <span class="ko">포항</span>. You can check times first on the Incheon Airport website (<a href="https://www.airport.kr">airport.kr</a>, under Transportation, then Bus).</p>
+        <dl class="times num">
+          <dt>From Terminal 2</dt><dd>07:00 · 09:00 · 11:00 · 12:00 · 13:00 · 15:10 · 17:00 · 19:00 · 21:00</dd>
+          <dt>From Terminal 1</dt><dd>07:20 · 09:20 · 11:20 · 12:20 · 13:20 · 15:30 · 17:20 · 19:20 · 21:20</dd>
+        </dl>
+        <p class="small">Timetable as listed in mid-2026. Confirm it before you travel. The 19:00 and later buses reach Pohang after midnight.</p>
+        <div class="meta"><span>about 5 hours</span><span>about ₩50,000 to ₩55,000</span></div>
+      </li>
+      <li>
+        <h3>Board at the platform printed on your ticket</h3>
+        <p>The driver loads your suitcases under the bus. Seats are reserved. The bus makes one short rest stop on the way, so note where it is parked and be back on time.</p>
+      </li>
+      <li>
+        <h3>Stay on at Gyeongju. Get off at Pohang, the last stop</h3>
+        <p>The bus stops in Gyeongju first. Your stop is Pohang Intercity Bus Terminal <span class="ko">(포항시외버스터미널)</span>.</p>
+      </li>
+      <li>
+        <h3>Take a taxi to campus</h3>
+        <p>Taxis wait in front of the terminal. Show the driver the <a href="#taxi">taxi card</a> below. City bus 302 also goes to campus, but it takes about 1.5 hours and is hard with luggage.</p>
+        <div class="meta"><span>taxi about 30 min</span><span>roughly ₩15,000 to ₩20,000</span></div>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<section id="busan">
+  <div class="eyebrow">04 · From Busan Gimhae Airport (PUS)</div>
+  <h2>One direct bus, about two hours</h2>
+  <p class="lead">Gimhae is closer to Pohang than Incheon, but far fewer international flights land there. It suits students flying from nearby countries such as Japan.</p>
+  <div class="card">
+    <ol class="steps">
+      <li>
+        <h3>Buy an intercity bus ticket to Pohang</h3>
+        <p>Ask for “Pohang” <span class="ko">(포항)</span> at the airport’s intercity bus ticket counter. Buses leave about once an hour, from about 7:20 AM to 10:00 PM.</p>
+        <div class="meta"><span>about 2 hours</span><span>about ₩15,000 to ₩17,000</span><span>about 15 buses a day</span></div>
+      </li>
+      <li>
+        <h3>Stay on at Gyeongju. Get off at Pohang Intercity Bus Terminal</h3>
+        <p>Then take a taxi to campus, as in step 4 of the airport bus route above.</p>
+        <div class="meta"><span>taxi about 30 min</span><span>roughly ₩15,000 to ₩20,000</span></div>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<style>
+.show{background:var(--navy);color:var(--page);border-radius:16px;padding:24px 22px;text-align:left}
+.show .lab{font-family:var(--display);font-weight:700;font-size:12px;letter-spacing:.12em;text-transform:uppercase;opacity:.75}
+.show .big{font-family:var(--ko);font-weight:700;font-size:clamp(28px,7.5vw,42px);line-height:1.25;margin:10px 0 8px}
+.show .addr{font-family:var(--ko);font-weight:500;font-size:clamp(17px,4.6vw,22px);line-height:1.4}
+.show .en{margin-top:14px;font-size:14px;opacity:.8}
+.phr{width:100%;border-collapse:collapse;font-size:15px}
+.phr td{padding:10px 0;border-top:1px solid var(--line);vertical-align:top}
+.phr tr:first-child td{border-top:0}
+.phr td:first-child{padding-right:14px;width:46%}
+</style>
+<section id="taxi">
+  <div class="eyebrow">05 · The last few kilometres</div>
+  <h2>Show this to your taxi driver</h2>
+  <p class="lead">Take a screenshot of this card now so it works without internet. Use the official taxi stand, check that the meter is on, and pay by card or cash when you arrive.</p>
+  <div class="stack">
+    <div class="show" lang="ko">
+      <div class="lab" lang="en">Please take me to Handong Global University</div>
+      <div class="big">한동대학교로 가주세요</div>
+      <div class="addr">경북 포항시 북구 흥해읍 한동로 558</div>
+      <div class="en" lang="en">Handong Global University · 558 Handong-ro, Heunghae-eup, Buk-gu, Pohang</div>
+    </div>
+    <div class="card">
+      <h3 style="font-size:17px;margin-bottom:6px">Other phrases you can point at</h3>
+      <table class="phr">
+        <tr><td>One ticket to Pohang, please.</td><td class="ko">포항 가는 표 한 장 주세요.</td></tr>
+        <tr><td>Does this bus go to Pohang?</td><td class="ko">이 버스 포항 가나요?</td></tr>
+        <tr><td>Where is the taxi stand?</td><td class="ko">택시 타는 곳이 어디예요?</td></tr>
+        <tr><td>Can I pay by card?</td><td class="ko">카드로 계산할 수 있나요?</td></tr>
+        <tr><td>Please help me.</td><td class="ko">도와주세요.</td></tr>
+      </table>
+    </div>
+  </div>
+</section>
+
+<style>
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.tip h3{font-size:16px;font-weight:800;margin-bottom:4px}
+.tip p{font-size:15px}
+@media (max-width:620px){.grid2{grid-template-columns:1fr}}
+</style>
+<section id="first">
+  <div class="eyebrow">06 · First time in Korea</div>
+  <h2>Six things that make the trip easier</h2>
+  <div class="grid2">
+    <div class="card tip"><h3>Carry Korean won</h3><p>Bring or exchange at least ₩100,000 at the airport. Money changers are hard to find near campus.</p></div>
+    <div class="card tip"><h3>Use staffed counters for tickets</h3><p>Visa and Mastercard work at ticket counters and in most taxis. Ticket machines sometimes refuse foreign cards.</p></div>
+    <div class="card tip"><h3>Get mobile data at the airport</h3><p>Buy a prepaid SIM or eSIM in the arrivals hall, or online before you fly. Airport Wi-Fi is free.</p></div>
+    <div class="card tip"><h3>Install Naver Map or KakaoMap</h3><p>Both have English and give better directions in Korea than other map apps.</p></div>
+    <div class="card tip"><h3>You do not need a transit card yet</h3><p>The Express Train, KTX, airport bus and taxis all take tickets, cards or cash. A T-money card is only needed later for city buses.</p></div>
+    <div class="card tip"><h3>Keep your passport and admission papers in your hand luggage</h3><p>Immigration may ask for your visa documents and your address in Korea. Use the campus address on the taxi card.</p></div>
+  </div>
+</section>
+
+<style>
+.qa{display:flex;flex-direction:column}
+.qa div{padding:14px 0;border-top:1px solid var(--line)}
+.qa div:first-child{border-top:0;padding-top:0}
+.qa div:last-child{padding-bottom:0}
+.qa h3{font-size:16.5px;font-weight:800;margin-bottom:4px}
+.contacts{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.contacts .fact b{font-size:20px}
+.contacts .fact p{font-size:13.5px;margin-top:4px}
+@media (max-width:620px){.contacts{grid-template-columns:1fr}}
+</style>
+<section id="help">
+  <div class="eyebrow">07 · If something goes wrong</div>
+  <h2>Delays, missed trains and who to call</h2>
+  <div class="stack">
+    <div class="card qa">
+      <div><h3>My flight is delayed and I will miss my KTX</h3><p>Change the ticket in the KORAIL+ app or at any Korail ticket counter as early as you can, then take a later train. A ticket for a train that has already left loses most of its value.</p></div>
+      <div><h3>I missed the last airport bus</h3><p>Use the train route instead. KTX trains to Pohang leave Seoul Station until around 10:20 PM.</p></div>
+      <div><h3>I cannot reach Pohang before midnight</h3><p>Stay near the airport or Seoul Station and travel in the morning. Email us so we know you are safe and when to expect you.</p></div>
+      <div><h3>My suitcase did not arrive</h3><p>Report it at your airline’s baggage desk before you leave the arrivals hall, and give the campus address for delivery.</p></div>
+      <div><h3>I am lost or cannot communicate</h3><p>Call 1330, the Korea Travel Helpline. It answers 24 hours a day in English and other languages and can speak to a driver or ticket clerk for you.</p></div>
+    </div>
+    <div class="contacts">
+      <div class="fact"><span>Office of International Affairs</span><b class="num">+82-54-260-1777</b><p><a href="mailto:exchange@handong.edu">exchange@handong.edu</a><br>Weekday office hours, Korea time</p></div>
+      <div class="fact"><span>Korea Travel Helpline</span><b class="num">1330</b><p>24 hours, English available</p></div>
+      <div class="fact"><span>Emergency</span><b class="num">112 · 119</b><p>112 police · 119 ambulance and fire</p></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.foot{margin:34px 0 40px;padding-top:18px;border-top:1px solid var(--line);font-size:13.5px;color:var(--muted)}
+.foot p+p{margin-top:6px}
+</style>
+<footer class="foot">
+  <p>Fares and timetables were checked in December 2026 and can change. Confirm times on the operator’s site or at the ticket counter before you travel.</p>
+  <p>Office of International Affairs · Handong Global University · 558 Handong-ro, Buk-gu, Pohang, Gyeongbuk 37554, Republic of Korea</p>
+</footer>
+
+</main>
+</body>
+</html>
